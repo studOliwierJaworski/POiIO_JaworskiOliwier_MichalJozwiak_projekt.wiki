@@ -7,4 +7,4 @@ Rozwiązanie pozwala na zarządzanie kalendarzem rezerwacji, automatyczne przypi
 
 <img width="512" height="443" alt="image" src="https://github.com/user-attachments/assets/411ab611-bc51-4822-8e3a-1cbec7441f4d" />
 
-link:https://hotellion.pl
+link:https://hotellion.pl/system-pms/
