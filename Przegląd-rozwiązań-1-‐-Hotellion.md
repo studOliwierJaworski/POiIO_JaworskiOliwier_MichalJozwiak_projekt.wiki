@@ -1,14 +1,7 @@
 ### Hotelion:
 to nowoczesny system zarządzania hotelem (PMS), który umożliwia kompleksową obsługę rezerwacji, zarządzanie dostępnością pokoi oraz kontrolę operacji hotelowych. System oferuje intuicyjny interfejs użytkownika oraz narzędzia wspierające codzienną pracę recepcji.
 Rozwiązanie pozwala na zarządzanie kalendarzem rezerwacji, automatyczne przypisywanie pokoi oraz monitorowanie statusu pobytów gości. Dodatkowo system wspiera obsługę płatności oraz generowanie raportów operacyjnych.
-Zalety:
--intuicyjny interfejs użytkownika
--łatwe zarządzanie rezerwacjami
--przejrzysty kalendarz dostępności
--wsparcie dla podstawowych operacji hotelowych
-Wady:
--ograniczone możliwości rozbudowy
--mniej zaawansowane funkcje niż w dużych systemach PMS
+
 
 
 
