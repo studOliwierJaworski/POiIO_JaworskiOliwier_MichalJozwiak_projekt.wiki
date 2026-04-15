@@ -1,2 +1,3 @@
 ## Przegląd rozwiązań
 *[Hotellion](Przegląd-rozwiązań-1-%E2%80%90-Hotellion)
+*[Oracle](Przegląd-do-rozwiązań-2-%E2%80%90-Oracle-Hospitality-OPERA-PMS)
