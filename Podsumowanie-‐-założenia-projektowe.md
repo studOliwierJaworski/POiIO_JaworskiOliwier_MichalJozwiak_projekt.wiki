@@ -1,12 +1,12 @@
 ## Główny cel naszego projektu - Stworzenie strony startowej z której będziemy mogli przechodzić do innych podstron takich jak:
 
-zameldowania
-wymeldowania
-stan czystości pokoi
-lista budzeń
-wiadomości hotelu
-tworzenie rezerwacji
-anulowanie rezerwacji
+- zameldowania
+- wymeldowania
+- stan czystości pokoi
+- lista budzeń
+- wiadomości hotelu
+- tworzenie rezerwacji
+- anulowanie rezerwacji
 
 
 Rozwiązania z istniejących programów, którymi chcemy się inspirować
