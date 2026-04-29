@@ -1,4 +1,4 @@
-Główny cel naszego projektu - Stworzenie strony startowej z której będziemy mogli przechodzić do innych podstron takich jak:
+## Główny cel naszego projektu - Stworzenie strony startowej z której będziemy mogli przechodzić do innych podstron takich jak:
 
 zameldowania
 wymeldowania
