@@ -8,3 +8,4 @@
 ### * [Podsumowanie - zalożenia projektowe](Podsumowanie-%E2%80%90-założenia-projektowe)
 
 ## Architektura programu
+### * [Diagram czynności](Diagram-czynności)
