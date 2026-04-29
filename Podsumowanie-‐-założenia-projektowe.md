@@ -17,4 +17,4 @@
 
 ### Opracowany diagram przypadków użycia
 
-![alt](url)
+<img width="3736" height="2408" alt="image" src="https://github.com/user-attachments/assets/e49fa8f5-189c-4f27-96fd-f74755204407" />
