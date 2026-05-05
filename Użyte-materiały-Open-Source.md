@@ -1,2 +1,2 @@
 Ikonki do strony głównej:
-https://graphicsurf.com/download/945/
+https://graphicsurf.com/item/hotel-free-icon-set/
