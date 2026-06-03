@@ -13,10 +13,12 @@ W przypadku pobierania ze strony -> zmieniamy format nupkg pliku na zip oraz wyp
 
 ## Krok 3:
 Jeżeli korzystamy z 2 plików SQL pobranych razem z projektem wystarczy:
+
 W Visual Studio usunąć odwołanie do pliku SQL a następnie dodać ręcznie odwołanie do pliku System.Data.SQLite.dll w naszym folderze.
 Plik SQLite.Interop.dll przenieść do folderu, w którym Visual Studio generuje plik .exe - w naszym przypadku x64\Debug\
 
 W przypadku ręcznego pobierania biblioteki ze strony:
+
 Wchodzimy w wypakowanym folderze do: lib -> net46
 Szukamy pliku System.Data.SQLite.dll
 Visual Studio ➔ Eksplorator rozwiązań ➔ Odwołania ➔ Dodaj odwołanie ➔ Przeglądaj i wskazujemy ten plik 
