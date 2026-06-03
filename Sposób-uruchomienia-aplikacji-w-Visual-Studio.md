@@ -1,9 +1,15 @@
-Po pobraniu pliku z gałęzi master należy:
 
-# Krok 1:
+### Ręczne pobieranie SQLite jest wymuszone przez problemy z kompatybilnością pomiędzy Visual Studio CLI i biblioteką w nim zawartą SQLite.
 
+### Po pobraniu pliku z gałęzi master należy:
 
-Krok 1: Ręczne pobranie paczki z NuGet.org nuget.org/packages/Stub.System.Data.SQLite.Core.NetFramework
+### Krok 1:
+Zastosowanie 2 plików SQL zawartych w gałęzi master (zalecane)
+
+Można również ręczne pobranie paczki z NuGet.org nuget.org/packages/Stub.System.Data.SQLite.Core.NetFramework lub 
+
+zastosowanie 2 plików SQL zawartych w gałęzi master
+
 
 pobieramy plik nupkg z about po prawej
 Krok 2: Magia z archiwum ZIP
