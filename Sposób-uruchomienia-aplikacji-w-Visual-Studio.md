@@ -4,11 +4,12 @@
 ### Po pobraniu plików projektu z gałęzi master należy:
 
 ### Krok 1:
-Zastosowanie 2 plików SQL zawartych w gałęzi master (zalecane).
-Można również ręczne pobranie paczki z NuGet.org nuget.org/packages/Stub.System.Data.SQLite.Core.NetFramework -> pobieramy plik nupkg z about po prawej stronie
+Zastosowanie 2 plików .dll z biblioteki SQL zawartych w gałęzi master (zalecane).
+
+Można również ręczne pobranie paczki z NuGet.org nuget.org/packages/Stub.System.Data.SQLite.Core.NetFramework -> pobieramy plik nupkg z zakładki About po prawej stronie.
 
 ## Krok 2:
-W przypadku pobierania ze strony -> zmieniamy format nupkg pliku na zip oraz wypakowywujemy plik zip do folderu projektu
+W przypadku pobierania ze strony -> zmieniamy format nupkg pliku na zip oraz wypakowywujemy plik zip do folderu projektu.
 
 ## Krok 3:
 Jeżeli korzystamy z 2 plików SQL pobranych razem z projektem wystarczy:
