@@ -1,6 +1,6 @@
 Po pobraniu pliku z gałęzi master należy:
 
-### Krok 1:
+# Krok 1:
 
 
 Krok 1: Ręczne pobranie paczki z NuGet.org nuget.org/packages/Stub.System.Data.SQLite.Core.NetFramework
