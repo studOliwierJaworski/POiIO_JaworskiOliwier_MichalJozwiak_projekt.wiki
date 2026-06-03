@@ -1,22 +1,17 @@
 
 ### Ręczne pobieranie SQLite jest wymuszone przez problemy z kompatybilnością pomiędzy Visual Studio CLI i biblioteką w nim zawartą SQLite.
 
-### Po pobraniu pliku z gałęzi master należy:
+### Po pobraniu plików projektu z gałęzi master należy:
 
 ### Krok 1:
 Zastosowanie 2 plików SQL zawartych w gałęzi master (zalecane)
+Można również ręczne pobranie paczki z NuGet.org nuget.org/packages/Stub.System.Data.SQLite.Core.NetFramework -> pobieramy plik nupkg z about po prawej stronie
 
-Można również ręczne pobranie paczki z NuGet.org nuget.org/packages/Stub.System.Data.SQLite.Core.NetFramework lub 
+## Krok 2:
+W przypadku pobierania ze strony ➔ zmieniamy format nupkg pliku na zip oraz wypakowywujemy plik zip do folderu projektu
 
-zastosowanie 2 plików SQL zawartych w gałęzi master
-
-
-pobieramy plik nupkg z about po prawej
-Krok 2: Magia z archiwum ZIP
-
-zmieniamy format nupkg pliku na zip
-wrzucamy folder z zipa do folderu projektu
-Krok 3: Wyciągnięcie odpowiednich plików 1. Główna biblioteka (dla Visual Studio):
+## Krok 3:
+Wyciągnięcie odpowiednich plików
 
 wchodzimy w wypakowanym folderze do: lib ➔ net46
 szukamy pliku System.Data.SQLite.dll
