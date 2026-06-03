@@ -10,6 +10,6 @@
 ## Architektura programu
 ### * [Diagram czynności](Diagram-czynności)
 
-
+### * [Diagram klas](Diagram-klas)
 
 ### * [Instrukcja instalacji SQLite w Visual Studio](Sposób-uruchomienia-aplikacji-w-Visual-Studio)
