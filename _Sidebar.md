@@ -12,4 +12,4 @@
 
 
 
-### * [Instrukcja instalacji SQLite w Visual Studio](Podsumowanie-%E2%80%90-założenia-projektowe)
+### * [Instrukcja instalacji SQLite w Visual Studio](Sposób-uruchomienia-aplikacji-w-Visual-Studio)
