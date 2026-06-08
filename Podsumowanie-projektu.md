@@ -29,3 +29,4 @@ Architektura programu pozwala na łatwą rozbudowę w przyszłości. Potencjalne
 * Moduł dla restauracji hotelowej (doliczanie posiłków do rachunku gościa)
 * Logowanie z podziałem na role (Administrator, Recepcja, Housekeeping)
 * Generowanie raportów (np. ilość posprzątanych pokoi danego dnia, ilość gości w miesiącu, raporty finansowe)
+* Rozbudowa modułu wymeldowań o rozszerzony kalendarz wyrózniający nam dni, w które wyjeżdzają goście
