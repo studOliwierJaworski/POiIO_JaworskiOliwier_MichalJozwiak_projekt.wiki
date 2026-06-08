@@ -5,56 +5,46 @@ classDiagram
 direction TB
 
 class Home {
-  <<glowne okno>>
   dashboard
   menu aplikacji
 }
 
 class TworzenieRezerwacjiForm {
-  <<formularz>>
   tworzy rezerwacje
 }
 
 class ZameldowaniaListaForm {
-  <<formularz>>
   pokazuje rezerwacje
   otwiera szczegoly
 }
 
 class WymeldowaniaListaForm {
-  <<formularz>>
   pokazuje wymeldowania
   otwiera szczegoly
 }
 
 class SzczegolyRezerwacjiForm {
-  <<formularz>>
   edytuje rezerwacje
   zmienia status meldunku
 }
 
 class StanCzystosciForm {
-  <<formularz>>
   zmienia stan czystosci
 }
 
 class PanelPokojuForm {
-  <<formularz>>
   dodaje pobudke
 }
 
 class ListaPokoiForm {
-  <<formularz>>
   pokazuje pokoje hotelowe
 }
 
 class PanelAdministratora {
-  <<formularz>>
   dodaje wiadomosci
 }
 
 class RezerwacjaService {
-  <<serwis SQLite>>
   rezerwacje
   pokoje
   czystosc
@@ -62,17 +52,14 @@ class RezerwacjaService {
 }
 
 class PobudkaService {
-  <<serwis SQLite>>
   pobudki
 }
 
 class DashboardService {
-  <<serwis>>
   statystyki
 }
 
 class Rezerwacja {
-  <<model>>
   gosc
   pokoj
   termin
@@ -82,7 +69,6 @@ class Rezerwacja {
 }
 
 class Pobudka {
-  <<model>>
   gosc
   pokoj
   data
@@ -90,7 +76,6 @@ class Pobudka {
 }
 
 class DashboardStats {
-  <<model>>
   zameldowania
   wymeldowania
   goscie
@@ -98,7 +83,6 @@ class DashboardStats {
 }
 
 class SQLiteHotelDB {
-  <<baza danych>>
   Rezerwacje
   Pobudki
   WiadomosciHotelowe
@@ -144,4 +128,5 @@ PobudkaService --> Pobudka : tworzy/zwraca
 
 RezerwacjaService --> SQLiteHotelDB : zapis/odczyt
 PobudkaService --> SQLiteHotelDB : zapis/odczyt
+
 ```
