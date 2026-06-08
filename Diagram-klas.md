@@ -6,57 +6,79 @@ direction TB
 
 class Home {
   <<glowne okno>>
-  otwiera moduly aplikacji
-  pokazuje dashboard
+  dashboard
+  menu aplikacji
 }
 
-class FormularzeRezerwacji {
-  <<formularze>>
-  tworzenie rezerwacji
-  lista zameldowan
-  lista wymeldowan
-  szczegoly rezerwacji
+class TworzenieRezerwacjiForm {
+  <<formularz>>
+  tworzy rezerwacje
 }
 
-class FormularzePokoi {
-  <<formularze>>
-  lista pokoi
-  stan czystosci
-  panel pokoju
+class ZameldowaniaListaForm {
+  <<formularz>>
+  pokazuje rezerwacje
+  otwiera szczegoly
+}
+
+class WymeldowaniaListaForm {
+  <<formularz>>
+  pokazuje wymeldowania
+  otwiera szczegoly
+}
+
+class SzczegolyRezerwacjiForm {
+  <<formularz>>
+  edytuje rezerwacje
+  zmienia status meldunku
+}
+
+class StanCzystosciForm {
+  <<formularz>>
+  zmienia stan czystosci
+}
+
+class PanelPokojuForm {
+  <<formularz>>
+  dodaje pobudke
+}
+
+class ListaPokoiForm {
+  <<formularz>>
+  pokazuje pokoje hotelowe
 }
 
 class PanelAdministratora {
   <<formularz>>
-  dodawanie wiadomosci hotelowych
-}
-
-class DashboardService {
-  <<serwis>>
-  liczy statystyki hotelu
+  dodaje wiadomosci
 }
 
 class RezerwacjaService {
   <<serwis SQLite>>
-  obsluguje rezerwacje
-  obsluguje pokoje
-  obsluguje czystosc
-  obsluguje wiadomosci
+  rezerwacje
+  pokoje
+  czystosc
+  wiadomosci
 }
 
 class PobudkaService {
   <<serwis SQLite>>
-  zapisuje pobudki
-  pobiera pobudki
+  pobudki
+}
+
+class DashboardService {
+  <<serwis>>
+  statystyki
 }
 
 class Rezerwacja {
   <<model>>
-  dane goscia
+  gosc
   pokoj
-  termin pobytu
-  status meldunku
+  termin
+  status
   platnosc
-  czystosc pokoju
+  czystosc
 }
 
 class Pobudka {
@@ -72,7 +94,7 @@ class DashboardStats {
   zameldowania
   wymeldowania
   goscie
-  wolne pokoje
+  wolnePokoje
 }
 
 class SQLiteHotelDB {
@@ -82,23 +104,43 @@ class SQLiteHotelDB {
   WiadomosciHotelowe
 }
 
-Home --> FormularzeRezerwacji : otwiera
-Home --> FormularzePokoi : otwiera
+Home --> TworzenieRezerwacjiForm : otwiera
+Home --> ZameldowaniaListaForm : otwiera
+Home --> WymeldowaniaListaForm : otwiera
+Home --> StanCzystosciForm : otwiera
+Home --> PanelPokojuForm : otwiera
+Home --> ListaPokoiForm : otwiera
 Home --> PanelAdministratora : otwiera
+
 Home --> DashboardService : pobiera statystyki
-Home --> PobudkaService : pokazuje pobudki
-Home --> RezerwacjaService : pokazuje wiadomosci
+Home --> PobudkaService : pobiera pobudki
+Home --> RezerwacjaService : pobiera wiadomosci
 
-FormularzeRezerwacji --> RezerwacjaService : tworza i aktualizuja rezerwacje
-FormularzePokoi --> RezerwacjaService : sprawdzaja pokoje i czystosc
-FormularzePokoi --> PobudkaService : dodaja pobudki
-PanelAdministratora --> RezerwacjaService : dodaje wiadomosci
+TworzenieRezerwacjiForm --> Rezerwacja : tworzy
+TworzenieRezerwacjiForm --> RezerwacjaService : zapisuje
 
-DashboardService --> RezerwacjaService : analizuje rezerwacje
+ZameldowaniaListaForm --> RezerwacjaService : pobiera/usuwa
+ZameldowaniaListaForm --> SzczegolyRezerwacjiForm : otwiera
 
-RezerwacjaService --> Rezerwacja : tworzy i zwraca
-PobudkaService --> Pobudka : tworzy i zwraca
+WymeldowaniaListaForm --> RezerwacjaService : pobiera
+WymeldowaniaListaForm --> SzczegolyRezerwacjiForm : otwiera
+
+SzczegolyRezerwacjiForm --> Rezerwacja : edytuje
+SzczegolyRezerwacjiForm --> RezerwacjaService : aktualizuje
+
+StanCzystosciForm --> RezerwacjaService : aktualizuje czystosc
+
+PanelPokojuForm --> RezerwacjaService : sprawdza goscia
+PanelPokojuForm --> Pobudka : tworzy
+PanelPokojuForm --> PobudkaService : zapisuje
+
+PanelAdministratora --> RezerwacjaService : zapisuje wiadomosc
+
+DashboardService --> RezerwacjaService : pobiera rezerwacje
 DashboardService --> DashboardStats : tworzy
+
+RezerwacjaService --> Rezerwacja : tworzy/zwraca
+PobudkaService --> Pobudka : tworzy/zwraca
 
 RezerwacjaService --> SQLiteHotelDB : zapis/odczyt
 PobudkaService --> SQLiteHotelDB : zapis/odczyt
