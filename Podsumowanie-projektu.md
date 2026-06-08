@@ -1,0 +1,1 @@
+Co udało nam się zaimplementować finalnie itd
