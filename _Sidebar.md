@@ -17,4 +17,4 @@
 
 ### * [Użyte materiały](Użyte-materiały)
 
-### * [Końcowe podsumowanie projektu](Podsumowanie-projektu)
+### * [Końcowe podsumowanie projektu](Końcowe-Podsumowanie-projektu)
