@@ -5,7 +5,7 @@ Projekt systemu do zarządzania hotelem został zakończony sukcesem, a wszystki
 ### Co udało nam się zaimplementować finalnie?
 
 1. **Bazę danych:**
-   * Zrezygnowaliśmy z konieczności ręcznego konfigurowania serwerów SQL. Aplikacja wykorzystuje bazę SQLite, która dzięki metodzie `InitializeBase()` sama tworzy plik `.db` oraz odpowiednie tabele przy pierwszym uruchomieniu.
+   * Aplikacja wykorzystuje bazę SQLite, która dzięki metodzie `InitializeBase()` sama tworzy plik `.db` oraz odpowiednie tabele przy pierwszym uruchomieniu.
 
 2. **Logikę działania aplikacji (Backend):**
    * Stworzono algorytm automatycznego przydzielania wolnego pokoju na podstawie wybranego standardu (DBLQ, SGL itp.) i sprawdzania dostępności w czasie.
