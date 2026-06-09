@@ -1,4 +1,3 @@
-# WSTĘPNY DIAGRAM
 
 ```mermaid
 classDiagram
